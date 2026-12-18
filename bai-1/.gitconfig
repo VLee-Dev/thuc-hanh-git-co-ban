@@ -1,0 +1,8 @@
+[user]
+	name = Nguyen Van B
+	email = nguyenvana@example.com
+[init]
+	defaultBranch = main
+[core]
+	editor = nano
+	autocrlf = input
